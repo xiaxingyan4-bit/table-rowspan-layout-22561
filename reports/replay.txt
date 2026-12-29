@@ -1,0 +1,25 @@
+$ python --version
+Python 3.8.15
+
+$ python -I -B run_all.py
+starter 0 ['A', 'B', 'B2', 'C', 'D'] 140970
+trial 80 [] 153166
+reference 80 [] 169260
+All local variants reproduced
+G: only the two candidate files and generated reports may differ from the listed files.
+H: engine.py entry solve docstring True imports [] direct print lines []
+H: checks.py entry verify docstring True imports [] direct print lines []
+E: rejected mutations 3 of 3
+F: review the invariant, isolation, boundaries and scale cost in rubric.md.
+Manual points outstanding: 20. This tool neither grades humans nor isolates code.
+
+$ python -I -B tests/verify.py trial
+trial 80 [] 153166
+
+$ python -I -B example.py
+[] [0, 4, 5]
+
+$ python -I -B audit.py
+two-row inputs: 8194 both versions and oracle agree
+seed 3222561: 500 pairs, 2000 comparisons, no input changes
+limits: 4096 columns, 100000 rows, expiry, group reset and full occupancy OK
